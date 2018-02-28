@@ -1,6 +1,6 @@
 We are trying to place overlay sky image on top of a photograph of iPad to fit into iPad screen.
 
-![Example with overlay](../images/withOverlay-example.png)
+![Example with overlay](https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/withOverlay-example.png)
 
 ### Using container image:
 ![Container image](https://raw.githubusercontent.com/paulz/PerspectiveTransform/master/Example/Tests/container.jpg)
@@ -10,11 +10,11 @@ We are trying to place overlay sky image on top of a photograph of iPad to fit i
 
 ## SVG pattern
 We can construct SVG file trying to fill polygon with pattern from image:
-![SVG with overlay](../images/svg-in-xcode-preview.png)
+![SVG with overlay](https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/svg-in-xcode-preview.png)
 
 ## SVG polygon
 We can use SVG to define corners of the polygon.
-![SVG with overlay](../images/svgAsVisibleOnGitHub.png)
+![SVG with overlay](https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/svgAsVisibleOnGitHub.png)
 
 After we constructed SVG using graphics editor we can get corners of the polygon from SVG file:
 [Example/Tests/with-overlay.svg](../../blob/master/Example/Tests/with-overlay.svg)
