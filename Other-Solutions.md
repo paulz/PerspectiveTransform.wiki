@@ -6,10 +6,29 @@ There are there solutions to the problem are known to the author:
 
 ## Perspective Transformation
 
-Homography=projective transformation=projectivity=collineation
+Homography is calculated here by constructing base homogeneous vectors. Since Homography=projective transformation=projectivity=collineation.
 
-See paper on 2D projective transformations (homographies):
-https://ags.cs.uni-kl.de/fileadmin/inf_ags/3dcv-ws11-12/3DCV_WS11-12_lec04.pdf
+See paper on [2D projective transformations (homographies)](https://ags.cs.uni-kl.de/fileadmin/inf_ags/3dcv-ws11-12/3DCV_WS11-12_lec04.pdf):
 
 ## Algebraic
+
+See [QuadrilateralCalc.swift](https://github.com/paulz/PerspectiveTransform/blob/master/Example/Tests/QuadrilateralCalc.swift#L69) with working example, that looks like:
+```swift
+        let a = -H*(x2a*x3a*y14 + x2a*x4a*y31 - x1a*x4a*y32 + x1a*x3a*y42)
+        let b = W*(x2a*x3a*y14 + x3a*x4a*y21 + x1a*x4a*y32 + x1a*x2a*y43)
+        let c = H*X*(x2a*x3a*y14 + x2a*x4a*y31 - x1a*x4a*y32 + x1a*x3a*y42) - H*W*x1a*(x4a*y32 - x3a*y42 + x2a*y43) - W*Y*(x2a*x3a*y14 + x3a*x4a*y21 + x1a*x4a*y32 + x1a*x2a*y43)
+
+        let d = H*(-x4a*y21*y3a + x2a*y1a*y43 - x1a*y2a*y43 - x3a*y1a*y4a + x3a*y2a*y4a)
+        let e = W*(x4a*y2a*y31 - x3a*y1a*y42 - x2a*y31*y4a + x1a*y3a*y42)
+        let f1 = (x4a*(Y*y2a*y31 + H*y1a*y32) - x3a*(H + Y)*y1a*y42 + H*x2a*y1a*y43 + x2a*Y*(y1a - y3a)*y4a + x1a*Y*y3a*(-y2a + y4a))
+        let f2 = x4a*y21*y3a - x2a*y1a*y43 + x3a*(y1a - y2a)*y4a + x1a*y2a*(-y3a + y4a)
+        let f = -(W*f1 - H*X*f2)
+```
+
 ## OpenCV
+
+[OpenCV](https://opencv.org) (Open Source Computer Vision Library)
+
+`cvFindHomography(source_matrix, destination_matrix, homography);` see [OpenCV findHomography() documentation](https://docs.opencv.org/3.4.1/d9/d0c/group__calib3d.html#ga4abc2ece9fab9398f2e560d53c8c9780)
+
+solves generic plane homography in 3D space
