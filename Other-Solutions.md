@@ -8,7 +8,9 @@ There are there solutions to the problem are known to the author:
 
 Homography is calculated here by constructing base homogeneous vectors. Since Homography=projective transformation=projectivity=collineation.
 
-See paper on [2D projective transformations (homographies)](https://ags.cs.uni-kl.de/fileadmin/inf_ags/3dcv-ws11-12/3DCV_WS11-12_lec04.pdf):
+See paper on [2D projective transformations (homographies)](https://ags.cs.uni-kl.de/fileadmin/inf_ags/3dcv-ws11-12/3DCV_WS11-12_lec04.pdf)
+
+See [Interactive Calculator in Javascript using CSS transform](http://jsfiddle.net/dFrHS/3/)
 
 ## Algebraic
 
