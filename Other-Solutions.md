@@ -12,7 +12,19 @@ See paper on [2D projective transformations (homographies)](https://ags.cs.uni-k
 
 See [Interactive Calculator in Javascript using CSS transform](http://jsfiddle.net/dFrHS/3/)
 
-## Algebraic
+## Linear Equation
+
+### Using `Accelerate` Framework.
+
+See this blog on  [Solving Linear Equations with Accelerate](http://connor-johnson.com/2015/10/17/solving-linear-equations-with-swift-and-accelerate/).
+
+Unfortunately Accelerate is C-based and involve pointers:
+```
+dgetrs_( UnsafeMutablePointer(mutating: $0), &N, &NRHS, &inMatrix, &LDA, &pivots, &solution, &LDB, &error )
+```
+And this approach is slow as it taking generic solution. It runs 5 times slower on average then the best methods, see [AccelerateSolvePerfTest](https://github.com/paulz/PerspectiveTransform/blob/master/Example/Tests/AccelerateSolvePerfTest.swift#L37)
+
+### Algebraic
 
 See [QuadrilateralCalc.swift](https://github.com/paulz/PerspectiveTransform/blob/master/Example/Tests/QuadrilateralCalc.swift#L69) with working example, that looks like:
 ```swift
