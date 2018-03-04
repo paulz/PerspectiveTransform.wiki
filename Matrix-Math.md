@@ -7,6 +7,10 @@ We can take advantage of the matrix calculations that framework offers. To calcu
 
 ## Homography Matrix
 
+By definition H is homography matrix when  **x' = H x**
+
+
+
 Draw Latex equations to create base vector matrix from 4 vectors:
 
 ```TeX
