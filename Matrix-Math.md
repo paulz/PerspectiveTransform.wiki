@@ -9,7 +9,7 @@ We can take advantage of the matrix calculations that framework offers. To calcu
 
 By definition H is homography matrix when  **x' = H x**
 
-[<img alt="Homography Matrix" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/0.homography_definition.png" width="50%"/>](https://www.codecogs.com/eqnedit.php?latex=\begin{pmatrix}&space;{&space;x&space;}_{&space;1&space;}^{&space;\prime&space;}&space;\\&space;{&space;x&space;}_{&space;2&space;}^{&space;\prime&space;}&space;\\&space;{&space;x&space;}_{&space;3&space;}^{&space;\prime&space;}&space;\end{pmatrix}=\begin{bmatrix}&space;{&space;h&space;}_{&space;11&space;}&space;&&space;{&space;h&space;}_{&space;12&space;}&space;&&space;{&space;h&space;}_{&space;13&space;}&space;\\&space;{&space;h&space;}_{&space;21&space;}&space;&&space;{&space;h&space;}_{&space;22&space;}&space;&&space;{&space;h&space;}_{&space;23&space;}&space;\\&space;{&space;h&space;}_{&space;31&space;}&space;&&space;{&space;h&space;}_{&space;32&space;}&space;&&space;{&space;h&space;}_{&space;33&space;}&space;\end{bmatrix}\times&space;\begin{pmatrix}&space;{&space;x&space;}_{&space;1&space;}&space;\\&space;{&space;x&space;}_{&space;2&space;}&space;\\&space;{&space;x&space;}_{&space;3&space;}&space;\end{pmatrix})
+[<img alt="Homography Matrix" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/0.homography_definition.png" width="50%"/>](https://tinyurl.com/y7h3abpe)
 
 Draw Latex equations to create base vector matrix from 4 vectors:
 
