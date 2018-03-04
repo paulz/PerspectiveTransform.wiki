@@ -1,0 +1,1 @@
+\begin{pmatrix} { x }_{ 1 }^{ \prime  } \\ { x }_{ 2 }^{ \prime  } \\ { x }_{ 3 }^{ \prime  } \end{pmatrix}=\begin{bmatrix} { h }_{ 11 } & { h }_{ 12 } & { h }_{ 13 } \\ { h }_{ 21 } & { h }_{ 22 } & { h }_{ 23 } \\ { h }_{ 31 } & { h }_{ 32 } & { h }_{ 33 } \end{bmatrix}\times \begin{pmatrix} { x }_{ 1 } \\ { x }_{ 2 } \\ { x }_{ 3 } \end{pmatrix}

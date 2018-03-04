@@ -1,0 +1,1 @@
+\\ S={ B }^{ -1 }\times\begin{bmatrix} { x }_{ 4 } \\ { y }_{ 4 } \\ 1 \end{bmatrix}\times\begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix}
