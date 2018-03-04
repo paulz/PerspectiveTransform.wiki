@@ -11,6 +11,10 @@ By definition H is homography matrix when  **x' = H x**
 
 [<img alt="Homography Matrix" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/0.homography_definition.png" width="50%"/>](https://tinyurl.com/y7h3abpe)
 
+```
+H = M(x')/M(x) = M' * M⁻¹
+```
+
 Draw Latex equations to create base vector matrix from 4 vectors:
 
 ```TeX
