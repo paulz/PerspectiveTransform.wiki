@@ -47,6 +47,16 @@ See [QuadrilateralCalc.swift](https://github.com/paulz/PerspectiveTransform/blob
 
 `cvFindHomography(source_matrix, destination_matrix, homography);` method.
 
+```C++
+Mat cv::findHomography	( InputArray 	srcPoints,
+                          InputArray 	dstPoints,
+                          int 	method = 0,
+                          double 	ransacReprojThreshold = 3,
+                          OutputArray 	mask = noArray(),
+                          const int 	maxIters = 2000,
+                          const double 	confidence = 0.995 )
+```
+
 See [OpenCV findHomography() documentation](https://docs.opencv.org/3.4.1/d9/d0c/group__calib3d.html#ga4abc2ece9fab9398f2e560d53c8c9780)
 
 It solves generic plane homography in 3D space and thus is less efficient for 2D projection. It runs 20 times slower on average then other methods, see [OpenCVPerformanceTest.swift](https://github.com/paulz/PerspectiveTransform/blob/master/Example/OpenCV-OSX-Tests/OpenCVPerformanceTest.swift#L39)
