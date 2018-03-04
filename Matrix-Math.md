@@ -15,6 +15,12 @@ By definition H is homography matrix when  **x' = H x**
 H = M(x')/M(x) = M' * M⁻¹
 ```
 
+One way to express M matrix is in terms of base vectors. For given 4 points we can define base vector based on first 3 points:
+
+[<img alt="Base Vector" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/1.base_vectors_matrix.png" width="25%"/>](https://tinyurl.com/y9lqbk7p)
+
+
+
 Draw Latex equations to create base vector matrix from 4 vectors:
 
 ```TeX
