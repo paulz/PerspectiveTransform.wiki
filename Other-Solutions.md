@@ -45,7 +45,7 @@ See [QuadrilateralCalc.swift](https://github.com/paulz/PerspectiveTransform/blob
 
 ### findHomography
 
-`cvFindHomography(source_matrix, destination_matrix, homography);` method.
+Find Homography method:
 
 ```C++
 Mat cv::findHomography	( InputArray 	srcPoints,
