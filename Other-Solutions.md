@@ -41,8 +41,12 @@ See [QuadrilateralCalc.swift](https://github.com/paulz/PerspectiveTransform/blob
 
 ## OpenCV
 
-[OpenCV](https://opencv.org) (Open Source Computer Vision Library) has `cvFindHomography(source_matrix, destination_matrix, homography);` method.
+[OpenCV](https://opencv.org) (Open Source Computer Vision Library) provide two possible solutions.
+
+### `cvFindHomography(source_matrix, destination_matrix, homography);` method.
 
 See [OpenCV findHomography() documentation](https://docs.opencv.org/3.4.1/d9/d0c/group__calib3d.html#ga4abc2ece9fab9398f2e560d53c8c9780)
 
 It solves generic plane homography in 3D space and thus is less efficient for 2D projection. It runs 20 times slower on average then other methods, see [PerformanceTest.swift](https://github.com/paulz/PerspectiveTransform/blob/master/Example/Tests/PerformanceTest.swift#L37)
+
+###
