@@ -1,6 +1,11 @@
 # Perspective Transform is Homography Matrix
 
-Using one of the Swift built-in Apple frameworks: [SIMD](https://developer.apple.com/library/content/releasenotes/General/iOS90APIDiffs/Swift/simd.html). [Single Instruction Multiple Data](https://en.wikipedia.org/wiki/SIMD).
+## SIMD Framework
+Using [Apple built-in Swift SIMD Framework](https://developer.apple.com/library/content/releasenotes/General/iOS90APIDiffs/Swift/simd.html). See more on [Single Instruction Multiple Data (SIMD)](https://en.wikipedia.org/wiki/SIMD).
+
+We can take advantage of the matrix calculations that framework offers. To calculate transformation we perform one multiplication and one inverse operations. SIMD can parallelize execution of those operations on multiple CPU cores. Result matrix can be calculated as fast as single devision and multiplication.
+
+## Homography Matrix
 
 Draw Latex equations to create base vector matrix from 4 vectors:
 
