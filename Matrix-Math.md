@@ -9,7 +9,7 @@ We can take advantage of the matrix calculations that framework offers. To calcu
 
 By definition H is homography matrix when  **x' = H x**
 
-<img alt="Homography Matrix" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/0.homography_definition.png" width="50%"/>
+[<img alt="Homography Matrix" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/0.homography_definition.png" width="50%"/>](https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/0.homography_definition.txt)
 
 Draw Latex equations to create base vector matrix from 4 vectors:
 
