@@ -41,12 +41,20 @@ See [QuadrilateralCalc.swift](https://github.com/paulz/PerspectiveTransform/blob
 
 ## OpenCV
 
-[OpenCV](https://opencv.org) (Open Source Computer Vision Library) provide two possible solutions.
+[OpenCV](https://opencv.org) (Open Source Computer Vision Library) provides two possible solutions: find homography and get perspective transform.
 
-### `cvFindHomography(source_matrix, destination_matrix, homography);` method.
+### findHomography
+
+`cvFindHomography(source_matrix, destination_matrix, homography);` method.
 
 See [OpenCV findHomography() documentation](https://docs.opencv.org/3.4.1/d9/d0c/group__calib3d.html#ga4abc2ece9fab9398f2e560d53c8c9780)
 
 It solves generic plane homography in 3D space and thus is less efficient for 2D projection. It runs 20 times slower on average then other methods, see [PerformanceTest.swift](https://github.com/paulz/PerspectiveTransform/blob/master/Example/Tests/PerformanceTest.swift#L37)
 
-###
+### getPerspectiveTransform
+
+From [the latest docs getPerspectiveTransform](https://docs.opencv.org/master/da/d54/group__imgproc__transform.html#ga8c1ae0e3589a9d77fffc962c49b22043)
+returns 3x3 perspective transformation for the corresponding 4 point pairs.
+```C++
+Mat cv::getPerspectiveTransform	(const Point2f 	src[], const Point2f 	dst[])	
+```
