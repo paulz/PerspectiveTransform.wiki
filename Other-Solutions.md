@@ -69,4 +69,4 @@ returns 3x3 perspective transformation for the corresponding 4 point pairs.
 Mat cv::getPerspectiveTransform	(const Point2f src[], const Point2f dst[])	
 ```
 
-This method is more efficient then the previous, but still 15 times slower then matrix or algebraic solutions. Relies on linear equations solutions even less generic.
+This method is more efficient then the previous, but still [15 times slower](https://github.com/paulz/PerspectiveTransform/blob/master/Example/OpenCV-OSX-Tests/OpenCVPerformanceTest.swift#L31) then matrix or algebraic solutions. Relies on linear equations solutions even less generic.
