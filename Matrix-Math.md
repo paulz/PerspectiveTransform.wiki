@@ -18,7 +18,9 @@ By definition H is homography matrix when  **x' = H x**
 H = M(x')/M(x) = M' * M⁻¹
 ```
 
-One way to express M matrix is in terms of base vectors. For given 4 points we can define base vector based on first 3 points:
+### Matrix calculation
+
+Determine a homography H given 4 point correspondences. One way to express M matrix is in terms of base vectors. For given 4 points we can define base vector based on first 3 points:
 
 <p align="center">
  <a href="https://tinyurl.com/y9lqbk7p">
