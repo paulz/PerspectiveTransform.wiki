@@ -57,13 +57,13 @@ Mat cv::findHomography	( InputArray 	srcPoints,
                           const double 	confidence = 0.995 )
 ```
 
-See [OpenCV findHomography() documentation](https://docs.opencv.org/3.4.1/d9/d0c/group__calib3d.html#ga4abc2ece9fab9398f2e560d53c8c9780)
+See [OpenCV findHomography() documentation](https://docs.opencv.org/modules/calib3d/doc/camera_calibration_and_3d_reconstruction.html?highlight=findhomography#Mat%20findHomography(InputArray%20srcPoints,%20InputArray%20dstPoints,%20int%20method,%20double%20ransacReprojThreshold,%20OutputArray%20mask))
 
 It solves generic plane homography in 3D space and thus is less efficient for 2D projection. It runs 20 times slower on average then other methods, see [OpenCVPerformanceTest.swift](https://github.com/paulz/PerspectiveTransform/blob/master/Example/OpenCV-OSX-Tests/OpenCVPerformanceTest.swift#L39). And from the maximum iterations parameter we can infer it uses a cycle of multiple approximations to find solution.
 
 ### getPerspectiveTransform
 
-From [the latest docs getPerspectiveTransform](https://docs.opencv.org/master/da/d54/group__imgproc__transform.html#ga8c1ae0e3589a9d77fffc962c49b22043)
+From [the latest docs getPerspectiveTransform](https://docs.opencv.org/modules/imgproc/doc/geometric_transformations.html#getperspectivetransform)
 returns 3x3 perspective transformation for the corresponding 4 point pairs.
 ```C++
 Mat cv::getPerspectiveTransform	(const Point2f src[], const Point2f dst[])	
