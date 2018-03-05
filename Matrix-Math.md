@@ -20,31 +20,36 @@ H = M(x')/M(x) = M' * M⁻¹
 
 ### Matrix calculation
 
-Determine a homography H given 4 point correspondences. One way to express M matrix is in terms of base vectors. 
+Determine a homography H given 4 point correspondences. One way to express M matrix is in terms of base vectors:
+
+```
+(0,0,0)
+(0,1,0)
+(1,1,0)
+(1,1,1)
+``` 
 
 For given 4 points we can define base vector based on first 3 points:
 
 <p align="center"><a href="https://tinyurl.com/y9lqbk7p">
-<img alt="Base Vector" align="center" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/1.base_vectors_matrix.png"
-width="25%"/><a>
+<img alt="Base Vector" align="center" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/1.base_vectors_matrix.png" height=200/><a>
 </p>
 
 And scale them so that 4th points maps to (1,1,1) point:
 
 <p align="center"><a href="https://tinyurl.com/ya3yueja">
-<img alt="Base Vector Equation" align="center" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/1.1.base_vectors_equation.png"
-width="25%"/><a>
+<img alt="Base Vector Equation" align="center" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/1.1.base_vectors_equation.png" height=200/><a>
 </p>
 
 
 Then one of the solutions can be calculated as: 
 
 <p align="center"><a href="https://tinyurl.com/y8taup2f">
-<img alt="Base Vector" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/2.solution_matrix.png" width="40%"/>
+<img alt="Base Vector" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/2.solution_matrix.png" height=200/>
 <a></p>
 
 giving us M as
 
 <p align="center"><a href="https://www.codecogs.com/eqnedit.php?latex=\\&space;M=B\times&space;S">
-<img alt="Base Vector" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/3.basis_vectors_to_points_map.png" width="15%"/>
+<img alt="Base Vector" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/3.basis_vectors_to_points_map.png" height=100/>
 <a></p>
