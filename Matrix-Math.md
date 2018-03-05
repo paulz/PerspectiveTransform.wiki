@@ -11,7 +11,7 @@ By definition H is homography matrix when  **x' = H x**
 
 <p align="center">
  <a href="https://tinyurl.com/y7h3abpe">
-<img alt="Homography Matrix" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/0.homography_definition.png" width="50%"/>
+<img alt="Homography Matrix" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/0.homography_definition.png" width="40%"/>
 </a>
 
 ```
@@ -28,6 +28,14 @@ Determine a homography H given 4 point correspondences. One way to express M mat
 width="25%"/><a>
 </p>
 
-Then one of the solutions can be calculated as: [<img alt="Base Vector" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/2.solution_matrix.png" width="25%"/>](https://tinyurl.com/y8taup2f)
+Then one of the solutions can be calculated as: 
 
-giving us M as [<img alt="Base Vector" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/3.basis_vectors_to_points_map.png" width="25%"/>](https://www.codecogs.com/eqnedit.php?latex=\\&space;M=B\times&space;S)
+<p align="center"><a href="https://tinyurl.com/y8taup2f">
+<img alt="Base Vector" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/2.solution_matrix.png" width="40%"/>
+<a></p>
+
+giving us M as
+
+<p align="center"><a href="https://www.codecogs.com/eqnedit.php?latex=\\&space;M=B\times&space;S">
+<img alt="Base Vector" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/3.basis_vectors_to_points_map.png" width="15%"/>
+<a></p>
