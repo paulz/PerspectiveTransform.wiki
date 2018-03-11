@@ -17,7 +17,7 @@ We can use SVG to define corners of the polygon.
 ![SVG with overlay](https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/svgAsVisibleOnGitHub.png)
 
 After we constructed SVG using graphics editor we can get corners of the polygon from SVG file:
-[Example/Tests/with-overlay.svg](../../blob/master/Example/Tests/with-overlay.svg)
+[Example/Tests/with-overlay.svg](https://github.com/paulz/PerspectiveTransform/blob/master/Example/Tests/with-overlay.svg)
 and we can see points:
 ```
 points="377.282671 41.4352201 459.781253 251.836131 193.321418 330.023027 108.315837 80.1687782 "
