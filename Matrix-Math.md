@@ -14,9 +14,11 @@ By definition H is homography matrix when  **x' = H x**
 <img alt="Homography Matrix" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/0.homography_definition.png" width="40%"/>
 </a>
 
+For а set of basis vectors, we can represent H as:
 ```
 H = M(x')/M(x) = M' * M⁻¹
 ```
+Then all we have to do is to find `M` that transforms perspective to base vectors coordinates.
 
 ### Matrix calculation
 
