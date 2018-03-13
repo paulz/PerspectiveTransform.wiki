@@ -25,9 +25,9 @@ Then all we have to do is to find `M` that transforms perspective to base vector
 Determine a homography H given 4 point correspondences. One way to express M matrix is in terms of base vectors:
 
 ```
-(0,0,0)
+(1,0,0)
 (0,1,0)
-(1,1,0)
+(0,0,1)
 (1,1,1)
 ``` 
 
