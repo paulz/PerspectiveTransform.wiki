@@ -10,6 +10,7 @@ Use [Kanban project](https://github.com/paulz/PerspectiveTransform/projects/1) t
 3. Travis runs fast all multiple jobs on several iOS simulators and Mac OS using build cache.
 4. Travis deploys tagged release and verifies `pod lib lint`.
 5. Carthage compatible, release is made by Carthage archive.
+6. Cocoapods and Bundle dependencies maintained up-to-date monthly
 
 
 ## Xcode Workspace
@@ -41,6 +42,8 @@ Verify all pages work with Live View open in the assistant editor window.
 3. Other iOS simulators to run tests in parallel
 
 `pod lib lint` should pass without warnings. When it fails Travis will rerun it with verbose output and will keep the generated workspace for inspection, see [lint retry with verbose](https://github.com/paulz/PerspectiveTransform/blob/1b55c17de8bb3e4b52cf3a62f991f96afe4b0f68/.travis.yml#L45)
+
+Travis runs [build monthly via Cron Job](https://travis-ci.org/paulz/PerspectiveTransform/settings) and fails if dependencies are outdated.
 
 ### Build time optimizations
 1. git shallow clone
