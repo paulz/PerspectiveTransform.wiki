@@ -9,7 +9,14 @@ Use [Kanban project](https://github.com/paulz/PerspectiveTransform/projects/1) t
 
 
 ## Xcode Workspace
+1. Install dependencies
+ ```
+ cd Example
+ pod install
+ ```
+2. Open workspace
 `open Example/PerspectiveTransform.xcworkspace`
+3. Autofix Xcode warnings by updating the Pods project to recommended settings and migrating to Swift 4.2. Verify that does not produce code changes
 
 ### `Example` scheme
 1. Run should open the app with two tabs:
