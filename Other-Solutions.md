@@ -1,7 +1,7 @@
-There are there solutions to the problem are known to the author:
+There are several solutions to the problem are known to the author:
 
-1. PerspectiveTransform, using matrixes based on SIMD Framework.
-2. Algebraic solution, which is spelled out linear equation calculations in a bunch of ugly code.
+1. PerspectiveTransform, using matrixes based on [SIMD Framework](https://developer.apple.com/documentation/accelerate/simd) - [Single instruction, multiple data](https://en.wikipedia.org/wiki/SIMD).
+2. An algebraic solution, which is spelled out linear equation calculations in a bunch of ugly code.
 3. OpenCV, which requires large library installation (~250Mb) and is about 15-20 times slower.
 
 ## Perspective Transformation
@@ -59,7 +59,7 @@ Mat cv::findHomography	( InputArray 	srcPoints,
 
 See [OpenCV findHomography() documentation](https://docs.opencv.org/modules/calib3d/doc/camera_calibration_and_3d_reconstruction.html?highlight=findhomography#Mat%20findHomography(InputArray%20srcPoints,%20InputArray%20dstPoints,%20int%20method,%20double%20ransacReprojThreshold,%20OutputArray%20mask))
 
-It solves generic plane homography in 3D space and thus is less efficient for 2D projection. It runs 20 times slower on average then other methods, see [OpenCVPerformanceTest.swift](https://github.com/paulz/PerspectiveTransform/blob/master/Example/OpenCV-OSX-Tests/OpenCVPerformanceTest.swift#L39). And from the maximum iterations parameter we can infer it uses a cycle of multiple approximations to find solution.
+It solves generic plane homography in 3D space and thus is less efficient for 2D projection. It runs 20 times slower on average than other methods, see [OpenCVPerformanceTest.swift](https://github.com/paulz/PerspectiveTransform/blob/master/Example/OpenCV-OSX-Tests/OpenCVPerformanceTest.swift#L39). And from the maximum iterations parameter, we can infer it uses a cycle of multiple approximations to find the solution.
 
 ### getPerspectiveTransform
 
@@ -69,4 +69,4 @@ returns 3x3 perspective transformation for the corresponding 4 point pairs.
 Mat cv::getPerspectiveTransform	(const Point2f src[], const Point2f dst[])	
 ```
 
-This method is more efficient then the previous, but still [15 times slower](https://github.com/paulz/PerspectiveTransform/blob/master/Example/OpenCV-OSX-Tests/OpenCVPerformanceTest.swift#L31) then matrix or algebraic solutions. Relies on linear equations solutions even less generic.
+This method is more efficient than the previous, but still [15 times slower](https://github.com/paulz/PerspectiveTransform/blob/master/Example/OpenCV-OSX-Tests/OpenCVPerformanceTest.swift#L31) then matrix or algebraic solutions. Relies on linear equations solutions even less generic.
