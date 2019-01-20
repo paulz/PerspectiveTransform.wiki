@@ -1,7 +1,7 @@
 There are several solutions to the problem are known to the author:
 
 1. PerspectiveTransform, using matrixes based on [SIMD Framework](https://developer.apple.com/documentation/accelerate/simd) - [Single instruction, multiple data](https://en.wikipedia.org/wiki/SIMD).
-2. An algebraic solution, which is spelled out linear equation calculations in a bunch of ugly code.
+2. An algebraic solution, which is spelled out linear equation calculations in [a bunch of ugly code](https://github.com/paulz/PerspectiveTransform/blob/3eae4ebdf9f550675f3359039e0976f01d08a5e8/Example/Tests/QuadrilateralCalc.swift#L73).
 3. OpenCV, which requires large library installation (~250Mb) and is about 15-20 times slower.
 
 ## Perspective Transformation
