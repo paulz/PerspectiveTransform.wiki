@@ -46,6 +46,7 @@ Verify all pages work with Live View open in the assistant editor window.
 1. git shallow clone
 2. cache cocoapods, bundler, brew
 3. pod repo update is done by git pull only once
+4. link cached brew package instead of installing
 
 ## Debug Travis Failures
 
