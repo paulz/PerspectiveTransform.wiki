@@ -10,7 +10,7 @@ Use [Kanban project](https://github.com/paulz/PerspectiveTransform/projects/1) t
 3. Travis runs fast all multiple jobs on several iOS simulators and Mac OS using build cache.
 4. Travis deploys tagged release and verifies `pod lib lint`.
 5. Carthage compatible, release is made by Carthage archive.
-6. Cocoapods and Bundle dependencies maintained up-to-date monthly
+6. Cocoapods and Bundle dependencies maintained up-to-date monthly by cron job.
 
 
 ## Xcode Workspace
