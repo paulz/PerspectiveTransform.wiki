@@ -54,7 +54,7 @@ Travis runs [build monthly via Cron Job](https://travis-ci.org/paulz/Perspective
 ## Debug Travis Failures
 
 * Delete [build cache](https://travis-ci.org/paulz/PerspectiveTransform/caches) after updating Podfile
-* Debug travis job using curl command and tmux session
+* Debug Travis job using curl command and ssh to the build machine using tmux session
 
 ### Create a temporary branch `fix-travis`
 
