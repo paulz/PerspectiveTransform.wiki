@@ -11,6 +11,15 @@ Use [Kanban project](https://github.com/paulz/PerspectiveTransform/projects/1) t
 ## Xcode Workspace
 `open Example/PerspectiveTransform.xcworkspace`
 
+### `Example` scheme
+1. Run should open the app with two tabs:
+   1. Drag text field corners, it should allow text editing
+   2. Tap to see the animation snapping sky in the frame of iPad.
+2. The test `Cmd-U` should run both Framework Unit Specs and App Specs
+
+### `Open CV Tests` scheme
+`OpenCV OSX Tests` target should pass tests on Mac OS
+
 ## Testing on [Travis](https://travis-ci.org/paulz/PerspectiveTransform)
 `pod lib lint` should pass without warnings. When it fails Travis will rerun it with verbose output and will keep the generated workspace for inspection, see [lint retry with verbose](https://github.com/paulz/PerspectiveTransform/blob/1b55c17de8bb3e4b52cf3a62f991f96afe4b0f68/.travis.yml#L45)
 
