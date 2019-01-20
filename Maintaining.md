@@ -23,6 +23,9 @@ Use [Kanban project](https://github.com/paulz/PerspectiveTransform/projects/1) t
 `open Example/PerspectiveTransform.xcworkspace`
 3. Autofix Xcode warnings by updating the Pods project to recommended settings and migrating to Swift 4.2. Verify that does not produce code changes
 
+### `Framework` scheme
+Build the PerspectiveTransform pod and run unit specs.
+
 ### `Example` scheme
 1. Run should open the app with two tabs:
    1. Drag text field corners, it should allow text editing
@@ -42,6 +45,7 @@ Verify all pages work with Live View open in the assistant editor window.
    * Performance test
    * Accelerate framework test using a linear equation
    * Algebraic method test to compare with the known solution
+3. OpenCV test on Mac
 
 ## [Travis](https://travis-ci.org/paulz/PerspectiveTransform) build
 ### Multiple Environments
