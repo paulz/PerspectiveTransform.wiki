@@ -4,9 +4,10 @@
 Use [Kanban project](https://github.com/paulz/PerspectiveTransform/projects/1) to track pending work:
 
 ## Architecture
-1. Example project builds the development pod
+1. Example project builds the development pod as a dependency.
 2. Dependencies are not checked, see [benefits ignoring Pods](https://guides.cocoapods.org/using/using-cocoapods.html#benefits-of-ignoring-the-pods-directory)
-
+3. Travis runs fast all multiple jobs on several iOS simulators and Mac OS.
+4. Travis deploys tagged release and verifies `pod lib lint`.
 
 ## Xcode Workspace
 1. Install dependencies
