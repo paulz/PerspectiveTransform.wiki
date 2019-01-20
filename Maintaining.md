@@ -5,12 +5,12 @@ Use [Kanban project](https://github.com/paulz/PerspectiveTransform/projects/1) t
 
 ## Architecture
 1. Code coverage is maintained at 100%, see [codecov.io](https://codecov.io/gh/paulz/PerspectiveTransform) report.
-1. Single workspace builds example Example and the development pod as a dependency.
-2. Dependencies are not checked, see [benefits ignoring Pods](https://guides.cocoapods.org/using/using-cocoapods.html#benefits-of-ignoring-the-pods-directory)
-3. Travis runs fast all multiple jobs on several iOS simulators and Mac OS using build cache.
+1. Single workspace builds Example app and the development pod as a dependency.
+2. Cocoapods are not checked, see [benefits ignoring Pods](https://guides.cocoapods.org/using/using-cocoapods.html#benefits-of-ignoring-the-pods-directory)
+3. Travis runs fast parallelizing multiple jobs on several iOS simulators and Mac OS using build cache.
 4. Travis deploys tagged release and verifies `pod lib lint`.
 5. Carthage compatible, release is made by Carthage archive.
-6. Cocoapods and Bundle dependencies maintained up-to-date monthly by cron job.
+6. Cocoapods and Bundle dependencies maintained up-to-date monthly by Cron Job.
 
 
 ## Xcode Workspace
