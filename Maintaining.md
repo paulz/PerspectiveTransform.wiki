@@ -7,7 +7,7 @@ Use [Kanban project](https://github.com/paulz/PerspectiveTransform/projects/1) t
 1. Code coverage is maintained at 100%, see [codecov.io](https://codecov.io/gh/paulz/PerspectiveTransform) report.
 1. Example project builds the development pod as a dependency.
 2. Dependencies are not checked, see [benefits ignoring Pods](https://guides.cocoapods.org/using/using-cocoapods.html#benefits-of-ignoring-the-pods-directory)
-3. Travis runs fast all multiple jobs on several iOS simulators and Mac OS.
+3. Travis runs fast all multiple jobs on several iOS simulators and Mac OS using build cache.
 4. Travis deploys tagged release and verifies `pod lib lint`.
 
 
@@ -41,7 +41,14 @@ Verify all pages work with Live View open in the assistant editor window.
 
 `pod lib lint` should pass without warnings. When it fails Travis will rerun it with verbose output and will keep the generated workspace for inspection, see [lint retry with verbose](https://github.com/paulz/PerspectiveTransform/blob/1b55c17de8bb3e4b52cf3a62f991f96afe4b0f68/.travis.yml#L45)
 
+### Build time optimizations
+1. git shallow clone
+2. cache cocoapods, bundler, brew
+
 ## Debug Travis Failures
+
+1. Delete [build cache](https://travis-ci.org/paulz/PerspectiveTransform/caches) after updating Podfile
+
 ### Create a temporary branch `fix-travis`
 
 Prepare environment, copy Xcode destination from Travis log
