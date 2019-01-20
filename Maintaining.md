@@ -35,6 +35,14 @@ Use [Kanban project](https://github.com/paulz/PerspectiveTransform/projects/1) t
 ### `Visual.playground`
 Verify all pages work with Live View open in the assistant editor window.
 
+## Tests
+1. Unit Specs run fast without host app against the dynamic swift framework
+2. App Specs
+   * Snapshot test against the expected image
+   * Performance test
+   * Accelerate framework test using a linear equation
+   * Algebraic method test to compare with the known solution
+
 ## [Travis](https://travis-ci.org/paulz/PerspectiveTransform) build
 ### Multiple Environments
 1. iPhone X to report coverage and deploy releases
