@@ -9,15 +9,17 @@ We can take advantage of the matrix calculations that framework offers. To calcu
 
 By definition H is homography matrix when  **x' = H x**
 
-<p align="center">
- <a href="https://tinyurl.com/y7h3abpe">
+<p align="center"><a href="https://tinyurl.com/y7h3abpe">
 <img alt="Homography Matrix" src="https://raw.githubusercontent.com/wiki/paulz/PerspectiveTransform/images/daum-equations/0.homography_definition.png" width="40%"/>
 </a>
+</p>
 
 For а set of basis vectors, we can represent H as:
+
 ```
 H = M(x')/M(x) = M' * M⁻¹
 ```
+
 Then all we have to do is to find `M` that transforms perspective to base vectors coordinates.
 
 ### Matrix calculation

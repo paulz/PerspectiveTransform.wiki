@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="641px" height="632px" viewBox="0 0 641 632" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>BasisVectors</title>
+    <desc>Created with Sketch.</desc>
+    <g id="BasisVectors" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path id="Y-vector" d="M225.404987,76.008175 L224.499986,347.508333 L224.491653,350.008319 L219.491681,349.991653 L219.500014,347.491667 L220.405014,75.9915084 L208.405081,75.9515086 L223.001667,47.0000028 L237.40492,76.0481747 L225.404987,76.008175 Z" fill="#4A90E2" fill-rule="nonzero"></path>
+        <path id="X-vector" d="M494.5,352 L223,352 L220.5,352 L220.5,347 L223,347 L494.5,347 L494.5,335 L523.5,349.5 L494.5,364 L494.5,352 Z" fill="#4A90E2" fill-rule="nonzero"></path>
+        <path id="Z-vector" d="M113.965224,543.035538 L220.30584,348.301808 L221.504032,346.107649 L225.892351,348.504032 L224.69416,350.698192 L118.353543,545.431921 L128.88551,551.183241 L102.260362,569.685983 L103.433257,537.284219 L113.965224,543.035538 Z" fill="#4A90E2" fill-rule="nonzero"></path>
+        <path id="XYZ-vector" d="M377.065393,283.027307 L224.030671,352.277656 L221.753015,353.308327 L219.691673,348.753015 L221.969329,347.722344 L375.00405,278.471995 L370.056829,267.539246 L402.455531,268.793866 L382.012614,293.960056 L377.065393,283.027307 Z" fill="#4A90E2" fill-rule="nonzero"></path>
+        <path d="M101.096776,269 L101.903224,569" id="Line-2-Copy-5" stroke="#9B9B9B" stroke-width="2" stroke-linecap="square" stroke-dasharray="7,6"></path>
+        <path d="M102,569.5 L402,569.5" id="Line-2-Copy" stroke="#9B9B9B" stroke-width="2" stroke-linecap="square" stroke-dasharray="7,6"></path>
+        <path d="M524.5,349.5 L404,570" id="Line-2-Copy-2" stroke="#9B9B9B" stroke-width="2" stroke-linecap="square" stroke-dasharray="7,6"></path>
+        <path d="M522.5,49.5 L402,270" id="Line-2-Copy-3" stroke="#9B9B9B" stroke-width="2" stroke-linecap="square" stroke-dasharray="7,6"></path>
+        <path d="M222.5,47.5 L102,268" id="Line-2-Copy-4" stroke="#9B9B9B" stroke-width="2" stroke-linecap="square" stroke-dasharray="7,6"></path>
+        <g id="Group" transform="translate(222.000000, 48.000000)" stroke="#9B9B9B" stroke-dasharray="7,6" stroke-linecap="square" stroke-width="2">
+            <path d="M0,0.5 L300,0.5" id="Line-2"></path>
+            <path d="M301.096776,2 L301.903224,301.998916" id="Line-2-Copy-6"></path>
+        </g>
+        <g id="Group-Copy" transform="translate(102.000000, 267.000000)" stroke="#9B9B9B" stroke-dasharray="7,6" stroke-linecap="square" stroke-width="2">
+            <path d="M0,0.5 L300,0.5" id="Line-2"></path>
+            <path d="M301.096776,2 L301.903224,301.998916" id="Line-2-Copy-6"></path>
+        </g>
+        <text id="0,0,1" font-family="SFProDisplay-Regular, SF Pro Display" font-size="25" font-weight="normal" line-spacing="31" letter-spacing="0.550000012" fill="#000000">
+            <tspan x="61" y="602">0,0,1</tspan>
+        </text>
+        <text id="0,1,0" font-family="SFProDisplay-Regular, SF Pro Display" font-size="25" font-weight="normal" line-spacing="31" letter-spacing="0.550000012" fill="#000000">
+            <tspan x="195" y="33">0,1,0</tspan>
+        </text>
+        <text id="1,0,0" font-family="SFProDisplay-Regular, SF Pro Display" font-size="25" font-weight="normal" line-spacing="31" letter-spacing="0.550000012" fill="#000000">
+            <tspan x="546" y="359">1,0,0</tspan>
+        </text>
+        <text id="1,1,1" font-family="SFProDisplay-Regular, SF Pro Display" font-size="25" font-weight="normal" line-spacing="31" letter-spacing="0.550000012" fill="#000000">
+            <tspan x="416" y="282">1,1,1</tspan>
+        </text>
+        <text id="X" font-family="SFProText-Semibold, SF Pro Text" font-size="25" font-weight="500" letter-spacing="-0.6029412" fill="#BD10E0">
+            <tspan x="523.414752" y="400">X</tspan>
+        </text>
+        <text id="Y" font-family="SFProText-Semibold, SF Pro Text" font-size="25" font-weight="500" letter-spacing="-0.6029412" fill="#BD10E0">
+            <tspan x="168.183307" y="83">Y</tspan>
+        </text>
+        <text id="Z" font-family="SFProText-Semibold, SF Pro Text" font-size="25" font-weight="500" letter-spacing="-0.6029412" fill="#BD10E0">
+            <tspan x="61.4213436" y="540">Z</tspan>
+        </text>
+    </g>
+</svg>
