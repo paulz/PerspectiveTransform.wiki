@@ -1,12 +1,15 @@
 There are several solutions to the problem are known to the author:
 
-1. PerspectiveTransform, using matrixes based on [SIMD Framework](https://developer.apple.com/documentation/accelerate/simd) - [Single instruction, multiple data](https://en.wikipedia.org/wiki/SIMD).
-2. An algebraic solution, which is spelled out linear equation calculations in [a bunch of ugly code](https://github.com/paulz/PerspectiveTransform/blob/3eae4ebdf9f550675f3359039e0976f01d08a5e8/Example/Tests/QuadrilateralCalc.swift#L73).
-3. OpenCV, which requires large library installation (~250Mb) and is about 15-20 times slower.
+1. This PerspectiveTransform, using matrixes based on [SIMD Framework](https://developer.apple.com/documentation/accelerate/simd) - [Single instruction, multiple data](https://en.wikipedia.org/wiki/SIMD).
+2. Linear Equation using Apple `Accelerate` Framework is slow as it solves a generic polynomial.
+3. An algebraic solution, which is spelled out linear equation calculations in [a bunch of ugly code](https://github.com/paulz/PerspectiveTransform/blob/3eae4ebdf9f550675f3359039e0976f01d08a5e8/Example/Tests/QuadrilateralCalc.swift#L73).
+4. OpenCV, which requires large library installation (~250Mb) and is about 15-20 times slower.
+5. Apple Core Image filters from `CICategoryGeometryAdjustment` suitable for UIImage transformations are slow and not applicable to views. See [CIPerspectiveTransform](https://developer.apple.com/library/archive/documentation/GraphicsImaging/Reference/CoreImageFilterReference/index.html#//apple_ref/doc/filter/ci/CIPerspectiveTransform) and [CIPerspectiveCorrection](https://developer.apple.com/library/archive/documentation/GraphicsImaging/Reference/CoreImageFilterReference/index.html#//apple_ref/doc/filter/ci/CIPerspectiveCorrection)
+ 
 
 ## Perspective Transformation
 
-Homography is calculated here by constructing base homogeneous vectors. Since Homography=projective transformation=projectivity=collineation.
+The homography is calculated here by constructing base homogeneous vectors. Since Homography=projective transformation=projectivity=collineation.
 
 See paper on [2D projective transformations (homographies)](https://ags.cs.uni-kl.de/fileadmin/inf_ags/3dcv-ws11-12/3DCV_WS11-12_lec04.pdf)
 
@@ -70,3 +73,7 @@ Mat cv::getPerspectiveTransform	(const Point2f src[], const Point2f dst[])
 ```
 
 This method is more efficient than the previous, but still [15 times slower](https://github.com/paulz/PerspectiveTransform/blob/master/Example/OpenCV-OSX-Tests/OpenCVPerformanceTest.swift#L31) then matrix or algebraic solutions. Relies on linear equations solutions even less generic.
+
+## Core Image Filter
+
+See blog [A Look at Perspective Transform and Correction With Core Image](https://dzone.com/articles/a-look-at-perspective-transform-correction-with-co). Core Image framework provides image detectors such as [CIRectangleFeature](https://developer.apple.com/documentation/coreimage/cirectanglefeature) to find image features, in this case, a perspective rectangle. However, rendering PNG image on top of JPEG will either inflate a JPEG size or likely to lose the sharpness of PNG. 
