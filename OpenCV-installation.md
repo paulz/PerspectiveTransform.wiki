@@ -23,3 +23,11 @@ Update list of necessary dependencies in [Example/OpenCV-OSX-Tests/install-openc
 including dependencies
 
 [Example/OpenCV-OSX-Tests/uninstall-opencv.sh](https://github.com/paulz/PerspectiveTransform/blob/master/Example/OpenCV-OSX-Tests/uninstall-opencv.sh)
+
+## Build Time Saved
+
+|Installation|Time|Command|
+|:---:|----|---|
+|Full| 5 minutes|`brew install opencv`|
+|Minimal| 2 minutes |`install-opencv.sh`|
+|Cache| 30 seconds|`actions/cache`+`install-opencv.sh`|
